@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "262433476575",
+    "project_id": "property-management-syst-d6659",
+    "storage_bucket": "property-management-syst-d6659.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:262433476575:android:169a5864f667cb44fe7e6a",
+        "android_client_info": {
+          "package_name": "com.example.property_management"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyA1WrMeSt77riU68_at_XAJ6rZIrQ-T7a8"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
